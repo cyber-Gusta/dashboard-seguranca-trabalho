@@ -1,6 +1,6 @@
 # Dashboard de RH · Segurança do trabalho
 
-![Resumo visual da simulação com frequência anual e frequência por horas de curso](docs/indicadores.svg)
+![Página Treinamento e acidentes no Power BI com filtros de setor e ano e frequência de acidentes por faixa de horas de curso](docs/treinamento-power-bi.png)
 
 **Quem acumulou mais horas de curso teve menos acidentes por hora trabalhada?** Neste cenário fictício, a frequência foi de 36,8 acidentes por milhão de horas no grupo com até 7 horas de curso e de 21,5 no grupo com 16 horas ou mais. O relatório permite explorar essa associação por setor e ano.
 
@@ -14,6 +14,8 @@
 Baixe o repositório completo, mantenha as pastas juntas e abra **[Seguranca.pbip](Seguranca.pbip)** no Power BI Desktop atualizado. Na guia **Página Inicial**, clique em **Atualizar** para carregar os 288 registros sintéticos incorporados ao modelo. O relatório inclui um filtro de setor, uma tabela de indicadores anuais, a frequência mensal e um gráfico de acidentes por setor e ano. Para obter um arquivo único após a atualização, use **Arquivo → Salvar como** e selecione o formato Power BI (.pbix).
 
 ## Resultado da simulação
+
+![Resumo visual da simulação com frequência anual e frequência por horas de curso](docs/indicadores.svg)
 
 | Indicador | 2024 | 2025 |
 | --- | ---: | ---: |
