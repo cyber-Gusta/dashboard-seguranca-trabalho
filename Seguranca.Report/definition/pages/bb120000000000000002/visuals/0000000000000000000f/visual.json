@@ -1,0 +1,84 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "0000000000000000000f",
+  "position": {
+    "x": 585,
+    "y": 15,
+    "width": 675,
+    "height": 185,
+    "z": 15,
+    "tabOrder": 15
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seguranca"
+                    }
+                  },
+                  "Property": "Ano"
+                }
+              },
+              "queryRef": "Seguranca.Ano"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seguranca"
+                    }
+                  },
+                  "Property": "Acidentes"
+                }
+              },
+              "queryRef": "Seguranca.Acidentes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seguranca"
+                    }
+                  },
+                  "Property": "Frequência por milhão de horas"
+                }
+              },
+              "queryRef": "Seguranca.Frequência por milhão de horas"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cenário simulado · frequência anual'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
