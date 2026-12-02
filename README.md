@@ -1,6 +1,13 @@
 # Dashboard de RH · Segurança do trabalho
 
-Uma queda na contagem de acidentes pode acompanhar uma redução nas horas trabalhadas. Este estudo compara os dois indicadores em quatro setores fictícios ao longo de 24 meses. O filtro de setor permite investigar se a tendência geral também aparece em cada área.
+![Resumo visual da simulação com frequência anual e frequência por horas de curso](docs/indicadores.svg)
+
+**Quem acumulou mais horas de curso teve menos acidentes por hora trabalhada?** Neste cenário fictício, a frequência foi de 36,8 acidentes por milhão de horas no grupo com até 7 horas de curso e de 21,5 no grupo com 16 horas ou mais. O relatório permite explorar essa associação por setor e ano.
+
+| Página no Power BI | O que explorar |
+| --- | --- |
+| Segurança do trabalho | Acompanhe os totais nos cartões e compare a frequência mensal e os acidentes por setor. |
+| Treinamento e acidentes | Filtre por ano e setor para comparar cada faixa de curso usando o mesmo denominador. |
 
 ## Explorar o painel
 
