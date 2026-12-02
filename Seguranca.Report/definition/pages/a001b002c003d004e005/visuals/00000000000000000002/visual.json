@@ -1,0 +1,110 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000000002",
+  "position": {
+    "x": 310,
+    "y": 15,
+    "width": 945,
+    "height": 220,
+    "z": 2,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seguranca"
+                    }
+                  },
+                  "Property": "Ano"
+                }
+              },
+              "queryRef": "Seguranca.Ano"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seguranca"
+                    }
+                  },
+                  "Property": "Acidentes"
+                }
+              },
+              "queryRef": "Seguranca.Acidentes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seguranca"
+                    }
+                  },
+                  "Property": "Horas trabalhadas"
+                }
+              },
+              "queryRef": "Seguranca.Horas trabalhadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seguranca"
+                    }
+                  },
+                  "Property": "Dias perdidos"
+                }
+              },
+              "queryRef": "Seguranca.Dias perdidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seguranca"
+                    }
+                  },
+                  "Property": "Frequência por milhão de horas"
+                }
+              },
+              "queryRef": "Seguranca.Frequência por milhão de horas"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segurança do trabalho | Comparativo anual · dados fictícios'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

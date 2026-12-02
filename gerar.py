@@ -1,6 +1,5 @@
-"""Reconstrói a base fictícia e o painel offline com a biblioteca padrão."""
+"""Reconstrói a base fictícia com a biblioteca padrão."""
 import csv
-import json
 import math
 import random
 from pathlib import Path
@@ -44,5 +43,3 @@ if __name__ == "__main__":
         writer = csv.DictWriter(arquivo, fieldnames=list(dados[0]))
         writer.writeheader()
         writer.writerows(dados)
-    modelo = (PASTA / "painel.html.in").read_text(encoding="utf-8")
-    (PASTA / "index.html").write_text(modelo.replace("__BASE__", json.dumps(dados)), encoding="utf-8")
